@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery — Ning Ning Yu 俞寧寧</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .gallery-category { margin-bottom: 60px; }
+        .gallery-category h3 {
+            font-size: 1.4rem; font-weight: 700; color: #fff; margin-bottom: 24px;
+            padding-bottom: 12px; border-bottom: 2px solid rgba(108, 99, 255, 0.3);
+            display: flex; align-items: center; gap: 10px;
+        }
+        .upload-section {
+            background: rgba(108, 99, 255, 0.05); border: 2px dashed rgba(108, 99, 255, 0.3);
+            border-radius: 16px; padding: 48px; text-align: center; margin: 48px 0;
+        }
+        .upload-section h3 { color: var(--primary-light); font-size: 1.3rem; margin-bottom: 12px; }
+        .upload-section p { color: var(--text-muted); font-size: 0.95rem; max-width: 500px; margin: 0 auto; }
+        .gallery-item.placeholder-card {
+            background: linear-gradient(135deg, rgba(108, 99, 255, 0.08), rgba(255, 107, 107, 0.05));
+            border: 1px dashed rgba(255,255,255,0.15);
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">NNY</a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html#about" class="nav-link">About</a></li>
+                <li><a href="index.html#resume" class="nav-link">Resume</a></li>
+                <li><a href="index.html#achievements" class="nav-link">Achievements</a></li>
+                <li><a href="index.html#articles" class="nav-link">Articles</a></li>
+                <li><a href="images.html" class="nav-link">Gallery</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="page-header">
+        <h1>Photo Gallery</h1>
+        <p>影像紀錄 · Moments from Ning Ning Yu's career and life</p>
+    </div>
+
+    <section class="section section-dark">
+        <div class="container">
+            <a href="index.html" class="back-link">← Back to Home</a>
+
+            <!-- Career & Awards -->
+            <div class="gallery-category">
+                <h3><span>🏆</span> Awards & Recognition</h3>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <div class="gallery-placeholder">
+                            <div class="gallery-icon">🏆</div>
+                            <h4>2024 Timmy Award</h4>
+                            <p>Best Tech Manager, North America — Ning Ning receiving the award at the Timmy Awards ceremony</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-placeholder">
+                            <div class="gallery-icon">🌟</div>
+                            <h4>華冠獎 Ceremony</h4>
+                            <p>Receiving the Huaguan Award from the President of Taiwan — Global Federation of Chinese Business Women</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-placeholder">
+                            <div class="gallery-icon">🎖️</div>
+                            <h4>Best Tech Workplace for Diversity</h4>
+                            <p>Taboola recognized for workplace diversity at the 2024 Timmy Awards</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Taboola IPO & Times Square -->
+            <div class="gallery-category">
+                <h3><span>📈</span> Taboola IPO & Milestones</h3>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <div class="gallery-placeholder">
+                            <div class="gallery-icon">🗽</div>
+                            <h4>Times Square Billboard</h4>
+                            <p>Ning Ning Yu featured on the Times Square screen during Taboola's IPO on June 30, 2021 (NASDAQ: TBLA)</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-placeholder">
+                            <div class="gallery-icon">🔔</div>
+                            <h4>Taboola IPO Day</h4>
+                            <p>Taboola's historic public listing on the New York Stock Exchange, June 2021</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-placeholder">
+                            <div class="gallery-icon">🏢</div>
+                            <h4>Taboola Taiwan Office Opening</h4>
+                            <p>Grand opening of Taboola's flagship Taiwan office and AI R&D center, 2024</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Speaking & Conferences -->
+            <div class="gallery-category">
+                <h3><span>🎤</span> Speaking & Events</h3>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <div class="gallery-placeholder">
+                            <div class="gallery-icon">🎤</div>
+                            <h4>Meet 創業小聚</h4>
+                            <p>Speaking on social innovation and entrepreneurship during the COVID-19 era</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-placeholder">
+                            <div class="gallery-icon">💡</div>
+                            <h4>AAMA Taipei Mentorship</h4>
+                            <p>Mentoring the next generation of Taiwanese entrepreneurs at AAMA台北搖籃計畫</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-placeholder">
+                            <div class="gallery-icon">🤝</div>
+                            <h4>國科會 Visit</h4>
+                            <p>Taboola team visiting Taiwan's National Science and Technology Council (NSTC)</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-placeholder">
+                            <div class="gallery-icon">🌐</div>
+                            <h4>Monte Jade President</h4>
+                            <p>Serving as President of the Southern California Monte Jade Science & Technology Association, 2020-2021</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Leadership & Team -->
+            <div class="gallery-category">
+                <h3><span>👥</span> Leadership & Team</h3>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <div class="gallery-placeholder">
+                            <div class="gallery-icon">🚀</div>
+                            <h4>Taboola Hackathon</h4>
+                            <p>Taboola's first worldwide hackathon featuring AI, robotics, and innovation projects</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-placeholder">
+                            <div class="gallery-icon">💻</div>
+                            <h4>LA R&D Team</h4>
+                            <p>Leading Taboola's Los Angeles R&D center, one of four global AI hubs</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-placeholder">
+                            <div class="gallery-icon">🇹🇼</div>
+                            <h4>Taiwan R&D Team</h4>
+                            <p>Building and growing the Taiwan AI R&D team — ~40 talented engineers and growing</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Upload CTA -->
+            <div class="upload-section">
+                <h3>Add Your Photos</h3>
+                <p>This gallery is ready for photos! Upload high-quality images to replace these placeholders and bring the gallery to life. Recommended image size: 1200×900px or larger.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand"><h3>Ning Ning Yu 俞寧寧</h3><p>VP of R&D · Taboola</p></div>
+                <div class="footer-links">
+                    <a href="https://www.linkedin.com/in/ningningyu/" target="_blank">LinkedIn</a>
+                    <a href="https://www.taboola.com" target="_blank">Taboola</a>
+                    <a href="images.html">Gallery</a>
+                </div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2026 ningningyu.com · All rights reserved</p></div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
